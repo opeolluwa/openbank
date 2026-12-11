@@ -1,7 +1,7 @@
-package com.opeolluwa.openbank.account.controllers;
+package com.opeolluwa.openbank.customers.controllers;
 
 
-import com.opeolluwa.openbank.account.services.AdminService;
+import com.opeolluwa.openbank.customers.services.AdminService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.RequestMapping;

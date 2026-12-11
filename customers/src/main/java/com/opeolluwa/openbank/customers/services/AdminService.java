@@ -1,4 +1,4 @@
-package com.opeolluwa.openbank.account.services;
+package com.opeolluwa.openbank.customers.services;
 
 import org.springframework.stereotype.Service;
 

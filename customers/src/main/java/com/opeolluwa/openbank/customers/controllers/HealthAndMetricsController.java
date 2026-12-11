@@ -1,6 +1,6 @@
-package com.opeolluwa.openbank.account.controllers;
+package com.opeolluwa.openbank.customers.controllers;
 
-import com.opeolluwa.openbank.account.services.HealthAndMetricsService;
+import com.opeolluwa.openbank.customers.services.HealthAndMetricsService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;

@@ -1,13 +1,14 @@
-package com.opeolluwa.openbank.account;
+package com.opeolluwa.openbank.customers;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class AccountApplication {
+public class CustomersApplication {
+
 
     public static void main(String[] args) {
-        SpringApplication.run(AccountApplication.class, args);
+        SpringApplication.run(CustomersApplication.class, args);
     }
 
 }
