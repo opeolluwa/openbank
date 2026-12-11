@@ -1,10 +1,10 @@
-package com.opeolluwa.openbank.account;
+package com.opeolluwa.openbank.customers;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class AccountApplicationTests {
+class CustomersApplicationTests {
 
     @Test
     void contextLoads() {

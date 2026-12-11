@@ -1,0 +1,27 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: openbank-customers-db
+    profiles: ["customers"]
+    environment:
+      POSTGRES_DB: customers
+      POSTGRES_USER: customers
+      POSTGRES_PASSWORD: customers
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - customers-db-data:/var/lib/postgresql/data
+    networks:
+      - customers
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U customers -d customers"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  customers-db-data:
+
+networks:
+  customers:
+    name: customers

@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.opeolluwa.openbank</groupId>
-    <artifactId>account</artifactId>
+    <artifactId>customers</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>account</name>
-    <description>account</description>
+    <name>customers</name>
+    <description>customers</description>
     <url/>
     <licenses>
         <license/>
