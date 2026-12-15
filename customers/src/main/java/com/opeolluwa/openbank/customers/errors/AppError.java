@@ -1,4 +1,5 @@
-package com.opeolluwa.openbank.customers.errors
+package com.opeolluwa.openbank.customers.errors;
 
 public class AppError extends Exception {
+
 }
