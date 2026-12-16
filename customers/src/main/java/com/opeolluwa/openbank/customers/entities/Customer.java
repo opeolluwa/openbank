@@ -9,7 +9,7 @@ import jakarta.persistence.Id;
 import java.time.LocalDate;
 import java.util.Date;
 
-@Entity
+//@Entity
 public class Customer {
     @Id
     private String identifier;
