@@ -1,0 +1,7 @@
+package com.opeolluwa.openbank.customers.services;
+
+import org.springframework.stereotype.Service;
+
+@Service
+public class AuthService {
+}
