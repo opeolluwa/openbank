@@ -1,18 +1,14 @@
 package com.opeolluwa.openbank.customers.adapters;
 
-import lombok.Data;
-import lombok.Getter;
-import lombok.RequiredArgsConstructor;
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
 
-@Getter
-@Data
-@RequiredArgsConstructor
-public class SignupRequest {
-    public String firstName;
-
-//    @NotEmpty("")
-    public String middleName;
-    public String lastName;
-    public String email;
-    public String password;
+public record SignupRequest(
+        @NotBlank String firstName,
+        String middleName,
+        @NotBlank String lastName,
+        @NotBlank @Email String email,
+        @NotBlank @Size(min = 8) String password
+) {
 }
