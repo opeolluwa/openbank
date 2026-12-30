@@ -1,0 +1,61 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: openbank-customers-db
+    environment:
+      POSTGRES_DB: customers
+      POSTGRES_USER: customers
+      POSTGRES_PASSWORD: customers
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - customers-db-data:/var/lib/postgresql/data
+    networks:
+      - internal
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U customers -d customers"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: pgadmin
+    restart: unless-stopped
+    ports:
+      - "8888:80"
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@backoffice.com
+      PGADMIN_DEFAULT_PASSWORD: backoffice
+      PGADMIN_CONFIG_SERVER_MODE: "False"
+      PGADMIN_CONFIG_MASTER_PASSWORD_REQUIRED: "False"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - pgadmin-data:/var/lib/pgadmin
+      - ./pgadmin-servers.json:/pgadmin4/servers.json:ro
+    networks:
+      - internal
+
+  maildev:
+    image: maildev/maildev
+    container_name: maildev
+    ports:
+      - "1080:1080"   # WEB UI
+      - "1025:1025"  #SMTP port
+    environment:
+      - MAILDEV_OUTGOING_HOST=localhost
+      - MAILDEV_OUTGOING_PORT=3400
+      - MAILDEV_OUTGOING_USER=backoffice
+      - MAILDEV_OUTGOING_PASS=backoffice
+    networks:
+      - internal
+
+volumes:
+  customers-db-data:
+  pgadmin-data:
+
+networks:
+  internal:
+    name: customers

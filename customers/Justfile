@@ -1,0 +1,16 @@
+set shell := ["bash", "-cu"]
+
+
+set dotenv-required := false
+set dotenv-load
+set dotenv-path := "./.env"
+set export
+
+compose := "docker compose"
+
+run:
+    {{compose}} up -d
+
+stop:
+    {{compose}} down
+
