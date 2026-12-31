@@ -1,9 +1,9 @@
 package com.opeolluwa.openbank.customers.controllers;
 
-import com.opeolluwa.openbank.customers.adapters.CustomerResponse;
-import com.opeolluwa.openbank.customers.adapters.FindCustomersRequestFilters;
-import com.opeolluwa.openbank.customers.adapters.PaginatedResponse;
-import com.opeolluwa.openbank.customers.adapters.PaginationParams;
+import com.opeolluwa.openbank.customers.adapters.requests.FindCustomersRequestFilters;
+import com.opeolluwa.openbank.customers.adapters.requests.PaginationParams;
+import com.opeolluwa.openbank.customers.adapters.responses.CustomerResponse;
+import com.opeolluwa.openbank.customers.adapters.responses.PaginatedResponse;
 import com.opeolluwa.openbank.customers.services.AdminService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;

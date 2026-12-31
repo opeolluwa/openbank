@@ -1,7 +1,7 @@
 package com.opeolluwa.openbank.customers.entities;
 
-import com.github.f4b6a3.ulid.UlidCreator;
-import com.opeolluwa.openbank.customers.adapters.SignupRequest;
+import de.huxhorn.sulky.ulid.ULID;
+import com.opeolluwa.openbank.customers.adapters.requests.SignupRequest;
 import com.opeolluwa.openbank.customers.enums.AccountStatus;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -59,7 +59,7 @@ public class  Customer {
         this.email = req.email();
         this.passwordHash = passwordHash;
         this.accountStatus = AccountStatus.UNVERIFIED;
-        this.identifier = UlidCreator.getUlid().toString();
+        this.identifier = new ULID().nextULID();
         this.createdAt = OffsetDateTime.now();
     }
 
