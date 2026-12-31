@@ -1,4 +1,4 @@
-package com.opeolluwa.openbank.customers.adapters;
+package com.opeolluwa.openbank.customers.adapters.responses;
 
 import com.opeolluwa.openbank.customers.entities.Customer;
 
@@ -18,4 +18,5 @@ public record CustomerResponse(
                 customer.getEmail()
         );
     }
+
 }

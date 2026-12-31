@@ -1,9 +1,9 @@
 package com.opeolluwa.openbank.customers.services;
 
-import com.opeolluwa.openbank.customers.adapters.CustomerResponse;
-import com.opeolluwa.openbank.customers.adapters.FindCustomersRequestFilters;
-import com.opeolluwa.openbank.customers.adapters.PaginatedResponse;
-import com.opeolluwa.openbank.customers.adapters.PaginationParams;
+import com.opeolluwa.openbank.customers.adapters.requests.FindCustomersRequestFilters;
+import com.opeolluwa.openbank.customers.adapters.requests.PaginationParams;
+import com.opeolluwa.openbank.customers.adapters.responses.CustomerResponse;
+import com.opeolluwa.openbank.customers.adapters.responses.PaginatedResponse;
 import com.opeolluwa.openbank.customers.entities.Customer;
 import com.opeolluwa.openbank.customers.repositories.CustomerSpecifications;
 import com.opeolluwa.openbank.customers.repositories.CustomersRepository;

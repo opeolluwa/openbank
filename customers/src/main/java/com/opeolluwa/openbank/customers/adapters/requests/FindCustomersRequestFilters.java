@@ -1,4 +1,4 @@
-package com.opeolluwa.openbank.customers.adapters;
+package com.opeolluwa.openbank.customers.adapters.requests;
 
 import com.opeolluwa.openbank.customers.enums.AccountStatus;
 

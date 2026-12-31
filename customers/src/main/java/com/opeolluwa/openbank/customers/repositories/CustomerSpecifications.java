@@ -1,6 +1,6 @@
 package com.opeolluwa.openbank.customers.repositories;
 
-import com.opeolluwa.openbank.customers.adapters.FindCustomersRequestFilters;
+import com.opeolluwa.openbank.customers.adapters.requests.FindCustomersRequestFilters;
 import com.opeolluwa.openbank.customers.entities.Customer;
 import org.springframework.data.jpa.domain.Specification;
 
